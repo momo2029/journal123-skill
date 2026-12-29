@@ -1,3 +1,5 @@
+![Journal123 — Find journals for your research](journal123.jpg)
+
 # Journal123 · Journal Finder
 
 [简体中文](README.zh-CN.md) · [Journal123](https://journal123.com/en/ai) · [Skill instructions](SKILL.md)
@@ -12,7 +14,22 @@ With the [skills CLI](https://skills.sh/):
 npx skills add momo2029/journal123-skill
 ```
 
-Select your agent when prompted. For a manual install, copy the `journal123-skill` directory into your agent’s skills folder, keeping `SKILL.md`, `scripts/`, `references/` and `examples/` together. The scripts require Python 3.9+ and network access to `journal123.com`.
+Select your agent when prompted. For a manual install, [download the Skill ZIP](https://github.com/momo2029/journal123-skill/releases/download/v1.0.1/journal123-skill-v1.0.1.zip), unzip it and copy the `journal123-skill` folder into your agent’s skills directory. The scripts require Python 3.9+ and network access to `journal123.com`.
+
+## A worked example: where would a study of MOOC videos fit?
+
+[Guo, Kim and Rubin (2014)](https://doi.org/10.1145/2556325.2566239) analyzed 6.9 million viewing sessions across four edX courses. They measured how long students watched and whether they attempted the exercises that followed. Suppose you have a **new** study on the same topic and a **US$500** publishing budget.
+
+> Search for open access journals using “online learning”. Compare Online Learning and OLER by ISSN, check the submission links and flag any differences between listed fees and publisher prices.
+
+Both journals appeared in the [directory comparison](https://journal123.com/en/compare?issn=1092-8235,2798-2351). Here’s what the publishers said on December 29, 2026:
+
+| Journal and submission page | Research fit | Journal123 APC | Publisher APC |
+| --- | --- | ---: | ---: |
+| [Online Learning](https://olj.onlinelearningconsortium.org/index.php/olj/about/submissions) · 1092-8235 | Online and blended learning, mainly in higher education | $0 | [No publication fee](https://olj.onlinelearningconsortium.org/index.php/olj/about) |
+| [Online Learning in Educational Research (OLER)](https://journal.foundae.com/index.php/oler/about/submissions) · 2798-2351 | [Instructional media and learner engagement](https://journal.foundae.com/index.php/oler/focusandscope) | $750 | [$700 on acceptance](https://journal.foundae.com/index.php/oler/apc) |
+
+**Start with Online Learning** if the study concerns higher education. OLER fits the video design question, but even the lower figure exceeds the budget by $200. Its fee page lists proofreading separately. Both submission pages are on the domains recorded for those ISSNs. This example used public keywords, not member-only abstract matching.
 
 ## Try it
 

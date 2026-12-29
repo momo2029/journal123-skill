@@ -1,3 +1,5 @@
+![Journal123 — 为你的研究找期刊](journal123.jpg)
+
 # Journal123 · 论文选刊与期刊推荐
 
 [English](README.md) · [Journal123 官网](https://journal123.com/zh/ai) · [技能说明](SKILL.md)
@@ -12,7 +14,22 @@
 npx skills add momo2029/journal123-skill
 ```
 
-也可以把整个 `journal123-skill` 文件夹放进助手的技能目录。请保留 `SKILL.md`、`scripts/`、`references/` 和 `examples/` 的相对位置。脚本需要 Python 3.9 或更新版本，并能访问 `journal123.com`。
+也可以[下载安装包](https://github.com/momo2029/journal123-skill/releases/download/v1.0.1/journal123-skill-v1.0.1.zip)，解压后把整个 `journal123-skill` 文件夹放进助手的技能目录。脚本需要 Python 3.9 或更新版本，并能访问 `journal123.com`。
+
+## 选刊实例：研究慕课视频，预算 500 美元，投哪本？
+
+[Guo、Kim 和 Rubin 发表的论文](https://doi.org/10.1145/2556325.2566239)分析了 edX 上 4 门课的 690 万次视频观看记录。学生看了多久？看完会不会做练习？假设你也写了一篇研究这两个问题的**新论文**，可以这样问：
+
+> 用「online learning」搜索开放获取期刊。按 ISSN 对比 Online Learning 和 OLER，查一下投稿入口。如果期刊官网的文章处理费和目录里的不一样，请把两个价格都列出来。
+
+两本期刊都能搜到。把 [Journal123 的对比结果](https://journal123.com/zh/compare?issn=1092-8235,2798-2351)和期刊官网放在一起看，差别就出来了（2026 年 12 月 29 日核对）：
+
+| 期刊与投稿入口 | 收稿方向 | 目录费用 | 官网费用 |
+| --- | --- | ---: | ---: |
+| [Online Learning](https://olj.onlinelearningconsortium.org/index.php/olj/about/submissions) · 1092-8235 | 在线和混合式学习，以高等教育为主 | 0 美元 | [不收出版费](https://olj.onlinelearningconsortium.org/index.php/olj/about) |
+| [Online Learning in Educational Research (OLER)](https://journal.foundae.com/index.php/oler/about/submissions) · 2798-2351 | [教学媒体设计与学习参与度](https://journal.foundae.com/index.php/oler/focusandscope) | 750 美元 | [录用后收 700 美元](https://journal.foundae.com/index.php/oler/apc) |
+
+**如果研究对象是高校学生，先看 Online Learning。** OLER 也收视频设计方向的研究，但按官网报价算，仍超预算 200 美元，可能还要另付英文校对费。两本期刊的投稿页域名都与相应 ISSN 的官网记录一致。这次用的是公开关键词，没有上传摘要，也没有调用会员匹配功能。
 
 ## 试着这样问
 
