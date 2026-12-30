@@ -1,6 +1,6 @@
 ![Journal123 — 为你的研究找期刊](journal123.jpg)
 
-# Journal123 · 论文选刊与期刊推荐
+# <img src="journal123.png" width="36" height="36" align="absmiddle" alt=""> Journal123 · 论文选刊与期刊推荐
 
 [English](README.md) · [Journal123 官网](https://journal123.com/zh/ai) · [技能说明](SKILL.md)
 

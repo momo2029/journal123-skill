@@ -1,6 +1,6 @@
 ![Journal123 — Find journals for your research](journal123.jpg)
 
-# Journal123 · Journal Finder
+# <img src="journal123.png" width="36" height="36" align="absmiddle" alt=""> Journal123 · Journal Finder
 
 [简体中文](README.zh-CN.md) · [Journal123](https://journal123.com/en/ai) · [Skill instructions](SKILL.md)
 
